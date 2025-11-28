@@ -1,0 +1,62 @@
+# Visual Studio cache
+.vs/
+*.VC.db
+*.VC.opendb
+
+# User-specific project files
+*.vcxproj.user
+
+# Build output directories
+x64/
+ARM64/
+Project4/x64/
+Project4/ARM64/
+
+# Intermediate artifacts
+*.obj
+*.pdb
+*.idb
+*.ipdb
+*.iobj
+*.tlog/
+*.log
+
+# Binaries
+*.exe
+*.dll
+# 编译输出
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.tlog
+*.log
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.userosscache
+
+# SysWhispers2 生成的文件（可选，如果你想提交生成的文件就注释掉）
+syscalls.h
+syscalls.c
+syscallsstubs.*
+
+# 临时文件
+*.tmp
+*.temp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+
